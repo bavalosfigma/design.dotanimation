@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Black",
+    "hex": "#000000"
+  },
+  {
+    "name": "light/blue/500",
+    "hex": "#0d99ff"
+  },
+  {
+    "name": "White",
+    "hex": "#ffffff"
+  },
+  {
+    "name": "Additional/Yellow",
+    "hex": "#fafd5d"
+  },
+  {
+    "name": "Cool Scheme/Gold",
+    "hex": "#b98e01"
+  },
+  {
+    "name": "Additional/Light Cyan",
+    "hex": "#c7f8fb"
+  },
+  {
+    "name": "Medium Gray",
+    "hex": "#6d6e6d"
+  },
+  {
+    "name": "Warm Scheme/Peach",
+    "hex": "#ffc9c1"
+  },
+  {
+    "name": "Additional/Dark Purple",
+    "hex": "#5d4493"
+  },
+  {
+    "name": "Core Scheme/Dark Green",
+    "hex": "#0a5c35"
+  },
+  {
+    "name": "Core Scheme/Lime",
+    "hex": "#e4ff97"
+  },
+  {
+    "name": "Core Scheme/Maroon",
+    "hex": "#721c1c"
+  },
+  {
+    "name": "Warm Scheme/Orange",
+    "hex": "#ff7237"
+  },
+  {
+    "name": "Cool Scheme/Neon Green",
+    "hex": "#67ff7f"
+  },
+  {
+    "name": "Warm Scheme/Periwinkle",
+    "hex": "#c4baff"
+  },
+  {
+    "name": "Core Scheme/Blue",
+    "hex": "#4d49fc"
+  },
+  {
+    "name": "Cool Scheme/Mint",
+    "hex": "#f3ffe3"
+  },
+  {
+    "name": "Additional/Navy",
+    "hex": "#045481"
+  },
+  {
+    "name": "Warm Scheme/Kelly Green",
+    "hex": "#24cb71"
+  },
+  {
+    "name": "Cool Scheme/Purple",
+    "hex": "#874fff"
+  }
+]
