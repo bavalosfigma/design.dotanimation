@@ -24,3 +24,13 @@ The local preview never uploads imported SVGs. Refreshing the page currently res
 - `dist/style.css`: responsive layout and appearance
 - `dist/app.js`: geometry, SVG import, animation generation, controls, and export
 - `.openai/hosting.json`: private Sites hosting identity
+
+## Deploy to GitHub Pages
+
+Every push to `main` publishes the contents of `dist/` automatically through `.github/workflows/deploy-pages.yml`. No build step or separate deployment command is required. Edit the files in `dist/`, commit, and push to `main`.
+
+Live site: https://bavalosfigma.github.io/design.dotanimation/
+
+Check progress in the repository's **Actions** tab under **Deploy studio to GitHub Pages**. To redeploy the current version manually, select that workflow and choose **Run workflow**. Repository **Settings → Pages → Build and deployment → Source** must remain set to **GitHub Actions**.
+
+The workflow checks JavaScript syntax before uploading the site, uses the `github-pages` deployment environment, and receives only the repository and deployment permissions it needs. GitHub provides its deployment credentials automatically; no additional secrets are required.
